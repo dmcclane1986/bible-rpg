@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Dialogue" load_steps=2 format=3 uid="uid://cgs6vr1qja703"]
+
+[ext_resource type="Script" uid="uid://fuv70y2p6f3i" path="res://scripts/dialogue/Dialogue.gd" id="1_m6rxt"]
+
+[resource]
+script = ExtResource("1_m6rxt")
+speaker = "Adam"
+lines = Array[String](["This is line 1", "Line 2 is here"])
+metadata/_custom_type_script = "uid://fuv70y2p6f3i"

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Dialogue" load_steps=2 format=3 uid="uid://test_choice_dialogue"]
+
+[ext_resource type="Script" uid="uid://fuv70y2p6f3i" path="res://scripts/dialogue/Dialogue.gd" id="1_m6rxt"]
+
+[resource]
+script = ExtResource("1_m6rxt")
+dialogue_id = "test_choice_dialogue"
+speaker = "Adam"
+lines = Array[String](["Should I warn them about the tree?"])
+choices = Array[String](["Yes, warn them", "No, say nothing"])
+choice_flags = Array[String](["WARNING_GIVEN", "WARNING_IGNORED"])
+required_flag = ""
+blocks_until_flag = ""
+metadata/_custom_type_script = "uid://fuv70y2p6f3i"
+

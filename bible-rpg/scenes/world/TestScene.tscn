@@ -1,0 +1,39 @@
+[gd_scene load_steps=7 format=3 uid="uid://dug0r5hv6ih8c"]
+
+[ext_resource type="Script" uid="uid://bp361quxu43ow" path="res://scenes/world/TestScene.gd" id="1_lw1hy"]
+[ext_resource type="Texture2D" uid="uid://dburrrfrqyvo2" path="res://assets/sprites/player/placeholder.png" id="2_2tisg"]
+[ext_resource type="Texture2D" uid="uid://dpxp8lnhqe3gi" path="res://assets/sprites/npcs/adam_placeholder.png" id="3_mj62g"]
+[ext_resource type="Texture2D" uid="uid://bd74ao5sqarar" path="res://assets/sprites/npcs/eve_placeholder.png" id="4_m2o3s"]
+[ext_resource type="Texture2D" uid="uid://boj08kt1t325o" path="res://assets/sprites/npcs/lion_placeholder.png" id="5_tvpqj"]
+[ext_resource type="Texture2D" uid="uid://davrfa4b4jkyu" path="res://assets/sprites/npcs/eagle_placeholder.png" id="6_quo6w"]
+
+[node name="TestScene" type="Node2D"]
+script = ExtResource("1_lw1hy")
+
+[node name="Label" type="Label" parent="."]
+offset_left = -200.0
+offset_top = -100.0
+offset_right = -8.0
+offset_bottom = -77.0
+text = "Phase 0 Setup Complete!"
+
+[node name="PlayerSprite" type="Sprite2D" parent="."]
+position = Vector2(-100, 0)
+texture = ExtResource("2_2tisg")
+
+[node name="AdamSprite" type="Sprite2D" parent="."]
+position = Vector2(-50, 0)
+texture = ExtResource("3_mj62g")
+
+[node name="EveSprite" type="Sprite2D" parent="."]
+texture = ExtResource("4_m2o3s")
+
+[node name="LionSprite" type="Sprite2D" parent="."]
+position = Vector2(50, 0)
+texture = ExtResource("5_tvpqj")
+
+[node name="EagleSprite" type="Sprite2D" parent="."]
+position = Vector2(100, 0)
+texture = ExtResource("6_quo6w")
+
+[node name="Camera2D" type="Camera2D" parent="."]

@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://cfuamg1lngaua"]
+
+[ext_resource type="Script" uid="uid://crh8s1ujnakqw" path="res://scenes/tests/Phase1IntegrationTest.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://b8hvppc1s7ryi" path="res://scenes/core/UI/DialogueBox.tscn" id="2"]
+
+[node name="Phase1IntegrationTest" type="Node2D"]
+script = ExtResource("1")
+
+[node name="DialogueBox" parent="." instance=ExtResource("2")]
+
+[node name="Camera2D" type="Camera2D" parent="."]

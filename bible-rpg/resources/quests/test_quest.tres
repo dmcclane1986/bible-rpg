@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Quest" load_steps=2 format=3]
+
+[ext_resource type="Script" uid="uid://dw2jgdblaym0g" path="res://scripts/quests/Quest.gd" id="1_quest"]
+
+[resource]
+script = ExtResource("1_quest")
+quest_id = "test_quest"
+title = "Test Quest"
+description = "This is a test quest to verify the quest system works."
+start_flag = ""
+complete_flag = "TEST_QUEST_COMPLETE"
+objective_type = "interact"
+objective_target = "test_target"
+quest_giver = "Test NPC"
+metadata/_custom_type_script = "uid://dw2jgdblaym0g"
+

@@ -1,0 +1,72 @@
+[gd_scene load_steps=2 format=3 uid="uid://b8hvppc1s7ryi"]
+
+[ext_resource type="Script" uid="uid://cl1h5630c88e1" path="res://scripts/dialogue/DialogueBox.gd" id="1_qfman"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_qfman")
+
+[node name="Panel" type="Panel" parent="."]
+modulate = Color(1, 1, 1, 0.9019608)
+custom_minimum_size = Vector2(600, 150)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="SpeakerLabel" type="Label" parent="Panel"]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 5.0
+offset_top = 5.0
+offset_right = 5.0
+offset_bottom = 35.0
+grow_horizontal = 2
+text = "Speaker Name"
+
+[node name="TextLabel" type="RichTextLabel" parent="Panel"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.23333333
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 1.0
+offset_bottom = -34.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Dialogue text will appear here..."
+fit_content = true
+
+[node name="ContinueButton" type="Button" parent="Panel"]
+custom_minimum_size = Vector2(100, 30)
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -89.0
+offset_top = -41.0
+offset_right = -10.0
+offset_bottom = -10.0
+grow_horizontal = 0
+grow_vertical = 0
+text = "Continue"
+
+[node name="ChoiceContainer" type="VBoxContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
